@@ -201,3 +201,7 @@ https://feeds.ivoox.com/feed_fg_f11691380_filtro_1.xml
 https://feeds.ivoox.com/feed_fg_f11302007_filtro_1.xml
 https://www.youtube.com/feeds/videos.xml?channel_id=UCuT3PiiD3XHlmfVM9B1OEvA
 https://misteriosdelaire.blogspot.com/feeds/posts/default
+https://www.youtube.com/feeds/videos.xml?channel_id=UCGjsm_jKC3_5DV1TeSuoUMg
+https://www.youtube.com/feeds/videos.xml?channel_id=UCKC77AR_zWXRTE2GOD_2Uag
+https://atareao.es/feed/
+https://boletnbch.substack.com/feed
